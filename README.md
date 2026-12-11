@@ -1,6 +1,6 @@
 ﻿# Luzi, tutor de inglés con IA local
 
-Tutor de inglés que corre en mi computador con un modelo de lenguaje local.
+Tutor de inglés enfocado en ingeniería programación que corre en mi computador con un modelo de lenguaje local.
 
 ## Funciones
 - Chat con el profesor
